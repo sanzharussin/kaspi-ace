@@ -56,4 +56,4 @@ flutter run
 
 ## Team
 
-Built together with Richen Shuiz and teammates. Original repository: https://github.com/rihen-shuiz/kaspi-final-project — licensed under MIT (see `LICENSE`).
+Built together with teammates as part of the NU Software Engineering course.
