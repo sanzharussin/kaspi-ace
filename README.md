@@ -2,7 +2,7 @@
 
 A web and mobile platform that connects food suppliers with business buyers (restaurants, cafés, shops) in Kazakhstan: verified buyer–supplier links, a live pricing catalog, bulk ordering, real-time chat and complaint handling.
 
-Team project for the Software Engineering course (CSCI 361) at Nazarbayev University, built in 8 days (November 2025).
+Team project for the Software Engineering course (CSCI 361) at Nazarbayev University (Fall 2025).
 
 **Stack:** Django + Django REST Framework, JWT auth (SimpleJWT), Django Channels (WebSockets), PostgreSQL · React + Vite · Flutter
 
